@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Learn about Full Stack Development including front-end and back-end technologies">
+    <meta name="keywords" content="Full Stack Development, Web Development, Front-end, Back-end, HTML, CSS, JavaScript">
+    <meta name="author" content="Aaska Rauniyar">
+    <meta name="copyright" content="Copyright © 2025">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta2/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assests/images/favicon.PNG" type="image/x-icon">
+    
+    <style>
+        :root {
+            --primary-color: #522B5B;
+            --secondary-color: #854F6C;
+            --dark-color: #DFB6B2;
+            --light-color: #ecf0f1;
+        }
+        
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--primary-color);
+            line-height: 1.6;
+        }
+        
+        .navbar {
+            background-color: var(--primary-color) !important;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .page-header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            padding: 5rem 0;
+            margin-top: 60px;
+            color: white;
+        }
+        
+        .tech-card {
+            border: none;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        
+        .tech-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .tech-card .card-header {
+            background-color: var(--secondary-color);
+            color: white;
+            font-weight: 600;
+        }
+        
+        .fullstack-diagram {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .benefit-item {
+            padding: 15px;
+            border-left: 3px solid var(--secondary-color);
+            margin-bottom: 15px;
+            background-color: rgba(26, 188, 156, 0.05);
+        }
+        .logo-img {
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo-img:hover {
+    transform: scale(1.05);
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 15px rgba(26, 188, 156, 0.3);
+}
+       .footer-logo {
+    opacity: 0.9;
+    transition: all 0.3s ease;
+    filter: grayscale(20%);
+    border-radius: 12px;
+}
+
+.footer-logo:hover {
+    opacity: 1;
+    filter: grayscale(0%);
+    transform: scale(1.05);
+} 
+      footer {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        footer a {
+            color: var(--light-color);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        footer a:hover {
+            color: var(--secondary-color);
+        }
+        
+        .social-icon {
+            color: white;
+            transition: color 0.3s ease;
+            font-size: 1.2rem;
+            margin: 0 10px;
+        }
+        
+        .social-icon:hover {
+            color: var(--secondary-color);
+        }
+         /* Back to top button */
+        .top-move {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            z-index: 100;
+            background: var(--secondary-color);
+            padding: 10px;
+            border-radius: 50%;
+            height: 50px;
+            width: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+        
+        .top-move.visible {
+            opacity: 1;
+        }
+        
+        .top-move i {
+            color: white;
+            font-size: 1.5rem;
+        }
+        
+        .section-title {
+            position: relative;
+            margin-bottom: 3rem;
+            color: var(--primary-color);
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: var(--secondary-color);
+        }
+    </style>
+    
+    <title>Full Stack Development - Portfolio</title>
+</head>
+<body>
+   <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+            <img src="logo.png" 
+                 alt="Full Stack Developer Logo" 
+                 width="50" 
+                 height="50" 
+                 class="me-2 logo-img">
+            <span class="d-none d-md-inline">Portfolio</span>
+        </a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="fullstack.html">Full Stack</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="html.html">HTML</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="css.html">CSS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="js.html">JavaScript</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="bs.html">Bootstrap</a>
+                    </li>
+                </ul>
+                <div class="d-flex ms-3">
+ <a class="btn btn-outline-light me-2" href="login.html">Log in</a>
+<a class="btn btn-success" href="register.html">Register</a>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold">Full Stack Development</h1>
+            <p class="lead">Master both front-end and back-end technologies to build complete web applications</p>
+        </div>
+    </header>
+
+    <!-- Content Section -->
+    <section class="py-5">
+        <div class="container">
+            <!-- Introduction -->
+            <div class="row mb-5 align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="mb-4">What is Full Stack Development?</h2>
+                    <p class="lead">Full Stack Development refers to the development of both front end (client side) and back end (server side) portions of web applications.</p>
+                    <p>A Full Stack Developer is someone who works with both the front end and back end of a web application. They are comfortable working with HTML, CSS, JavaScript for the front end, and server-side languages like PHP, Python, or Node.js for the back end, along with database technologies like MySQL, MongoDB, etc.</p>
+                    <p>Full Stack Developers have a broad skill set that allows them to build complete web applications from scratch, handling everything from user interfaces to server logic and databases.</p>
+                </div>
+                <div class="col-lg-6">
+                    <img src="full stack diagram.png" alt="Full Stack Development Diagram" class="img-fluid fullstack-diagram">
+                </div>
+            </div>
+            
+            <!-- Technologies -->
+            <h2 class="text-center mb-5">Full Stack Technologies</h2>
+            <div class="row">
+                <!-- Front-end Card -->
+                <div class="col-md-6">
+                    <div class="tech-card h-100">
+                        <div class="card-header">
+                            <h3 class="mb-0 text-center"><i class="fas fa-desktop me-2"></i>Front-end Technologies</h3>
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item"><i class="fab fa-html5 text-danger me-2"></i> <strong>HTML</strong> - The structure of web pages</li>
+                                <li class="list-group-item"><i class="fab fa-css3-alt text-primary me-2"></i> <strong>CSS</strong> - The styling of web pages</li>
+                                <li class="list-group-item"><i class="fab fa-js-square text-warning me-2"></i> <strong>JavaScript</strong> - The behavior of web pages</li>
+                                <li class="list-group-item"><i class="fas fa-bold text-purple me-2"></i> <strong>Bootstrap</strong> - Front-end framework for responsive design</li>
+                                <li class="list-group-item"><i class="fab fa-react text-info me-2"></i> <strong>React/Angular/Vue</strong> - Front-end frameworks</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Back-end Card -->
+                <div class="col-md-6">
+                    <div class="tech-card h-100">
+                        <div class="card-header">
+                            <h3 class="mb-0 text-center"><i class="fas fa-server me-2"></i>Back-end Technologies</h3>
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item"><i class="fab fa-php text-secondary me-2"></i> <strong>PHP</strong> - Server-side scripting language</li>
+                                <li class="list-group-item"><i class="fas fa-database text-info me-2"></i> <strong>MySQL</strong> - Relational database management system</li>
+                                <li class="list-group-item"><i class="fab fa-node-js text-success me-2"></i> <strong>Node.js</strong> - JavaScript runtime environment</li>
+                                <li class="list-group-item"><i class="fab fa-python text-primary me-2"></i> <strong>Python</strong> - General-purpose programming language</li>
+                                <li class="list-group-item"><i class="fas fa-fire text-danger me-2"></i> <strong>APIs</strong> - RESTful services and microservices</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Example section -->
+<div class="card my-4">
+    <div class="card-header">
+        <h3>Full Stack Demonstration</h3>
+    </div>
+    <div class="card-body">
+        <p>This contact form demonstrates full stack development:</p>
+        <ul>
+            <li><strong>Front-end:</strong> HTML form with CSS styling</li>
+            <li><strong>Back-end:</strong> PHP processing and MySQL database storage</li>
+        </ul>
+        <a href="contact.php" class="btn btn-primary">View Working Example</a>
+    </div>
+</div>
+            
+            <!-- Benefits -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <h2 class="text-center mb-5">Benefits of Full Stack Development</h2>
+                    <div class="row">
+                        <div class="col-md-4">
+                            <div class="benefit-item">
+                                <h4><i class="fas fa-globe text-success me-2"></i> End-to-End Development</h4>
+                                <p>Full Stack Developers can handle all aspects of development, from user interface to database design, ensuring seamless integration.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="benefit-item">
+                                <h4><i class="fas fa-dollar-sign text-success me-2"></i> Cost Effective</h4>
+                                <p>Hiring a Full Stack Developer is often more economical than hiring separate front-end and back-end developers.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="benefit-item">
+                                <h4><i class="fas fa-clock text-success me-2"></i> Faster Development</h4>
+                                <p>With knowledge of the entire stack, developers can make decisions that speed up the development process.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="benefit-item">
+                                <h4><i class="fas fa-sync-alt text-success me-2"></i> Better Team Collaboration</h4>
+                                <p>Understanding both sides helps in better communication and collaboration with team members.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="benefit-item">
+                                <h4><i class="fas fa-lightbulb text-success me-2"></i> Problem Solving</h4>
+                                <p>Ability to see the big picture helps in troubleshooting and solving complex problems.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="benefit-item">
+                                <h4><i class="fas fa-briefcase text-success me-2"></i> Career Opportunities</h4>
+                                <p>Full Stack Developers are in high demand with competitive salaries and diverse job opportunities.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Learning Path -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <h2 class="text-center mb-5">Learning Path</h2>
+                    <div class="card shadow-sm">
+                        <div class="card-body">
+                            <div class="steps">
+                                <div class="step mb-4">
+                                    <div class="step-number bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">1</div>
+                                    <div class="step-content ms-3 d-inline-block">
+                                        <h5>Front-end Fundamentals</h5>
+                                        <p>Master HTML, CSS, and JavaScript - the core building blocks of web development.</p>
+                                    </div>
+                                </div>
+                                <div class="step mb-4">
+                                    <div class="step-number bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">2</div>
+                                    <div class="step-content ms-3 d-inline-block">
+                                        <h5>Front-end Frameworks</h5>
+                                        <p>Learn Bootstrap for responsive design and React/Angular/Vue for modern web apps.</p>
+                                    </div>
+                                </div>
+                                <div class="step mb-4">
+                                    <div class="step-number bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">3</div>
+                                    <div class="step-content ms-3 d-inline-block">
+                                        <h5>Back-end Development</h5>
+                                        <p>Choose a server-side language (PHP, Node.js, Python) and learn server concepts.</p>
+                                    </div>
+                                </div>
+                                <div class="step mb-4">
+                                    <div class="step-number bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">4</div>
+                                    <div class="step-content ms-3 d-inline-block">
+                                        <h5>Databases</h5>
+                                        <p>Understand database systems like MySQL, MongoDB, and how to interact with them.</p>
+                                    </div>
+                                </div>
+                                <div class="step">
+                                    <div class="step-number bg-primary text-white rounded-circle d-inline-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">5</div>
+                                    <div class="step-content ms-3 d-inline-block">
+                                        <h5>APIs & Deployment</h5>
+                                        <p>Learn to create RESTful APIs and deploy your applications to the cloud.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+<footer class="py-5">
+    <div class="container">
+        <div class="text-center mb-4">
+            <img src="logo.png" 
+                 alt="Developer Logo" 
+                 width="60" 
+                 class="footer-logo mb-3">
+        </div>
+                <div class="col-lg-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <div class="d-flex flex-wrap">
+                        <a href="index.html" class="me-3 mb-2">Home</a>
+                        <a href="fullstack.html" class="me-3 mb-2">Full Stack</a>
+                        <a href="html.html" class="me-3 mb-2">HTML</a>
+                        <a href="css.html" class="me-3 mb-2">CSS</a>
+                        <a href="js.html" class="me-3 mb-2">JavaScript</a>
+                        <a href="bs.html" class="me-3 mb-2">Bootstrap</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5>Connect With Me</h5>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/9779745358270" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2025 Aaska Rauniyar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <div class="top-move" id="move-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Scroll to top button
+        const topButton = document.getElementById('move-top');
+        
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                topButton.classList.add('visible');
+            } else {
+                topButton.classList.remove('visible');
+            }
+        });
+        
+        topButton.addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

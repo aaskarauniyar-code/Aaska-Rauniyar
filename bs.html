@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Learn about Bootstrap - the most popular CSS framework for building responsive, mobile-first websites">
+    <meta name="keywords" content="Bootstrap, CSS Framework, Responsive Design, Front-end Development">
+    <meta name="author" content="Aaska Rauniyar">
+    <meta name="copyright" content="Copyright © 2025">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta2/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/images/favicon.PNG" type="image/x-icon">
+    
+    <style>
+        :root {
+            --primary-color: #522B5B;
+            --secondary-color: #854F6C;
+            --dark-color: #DFB6B2;
+            --light-color: #ecf0f1;
+        }
+        
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--primary-color);
+            line-height: 1.6;
+        }
+        
+        .navbar {
+            background-color: var(--primary-color) !important;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .page-header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            padding: 5rem 0;
+            margin-top: 60px;
+            color: white;
+        }
+        
+        .feature-card {
+            border: none;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+            height: 100%;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+        }
+        
+        .bootstrap-example {
+            border: 1px solid #dee2e6;
+            border-radius: 5px;
+            padding: 15px;
+            margin-bottom: 20px;
+            background-color: #f8f9fa;
+        }
+        .logo-img {
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo-img:hover {
+    transform: scale(1.05);
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 15px rgba(26, 188, 156, 0.3);
+}
+        footer {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        footer a {
+            color: var(--light-color);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        footer a:hover {
+            color: var(--secondary-color);
+        }
+        
+        .social-icon {
+            color: white;
+            transition: color 0.3s ease;
+            font-size: 1.2rem;
+            margin: 0 10px;
+        }
+        
+        .social-icon:hover {
+            color: var(--secondary-color);
+        }
+         /* Back to top button */
+        .top-move {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            z-index: 100;
+            background: var(--secondary-color);
+            padding: 10px;
+            border-radius: 50%;
+            height: 50px;
+            width: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+        
+        .top-move.visible {
+            opacity: 1;
+        }
+        
+        .top-move i {
+            color: white;
+            font-size: 1.5rem;
+        }
+        
+        .section-title {
+            position: relative;
+            margin-bottom: 3rem;
+            color: var(--primary-color);
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: var(--secondary-color);
+        }
+    </style>
+    
+    <title>Bootstrap - Portfolio</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+            <img src="logo.png" 
+                 alt="Full Stack Developer Logo" 
+                 width="50" 
+                 height="50" 
+                 class="me-2 logo-img">
+            <span class="d-none d-md-inline">Portfolio</span>
+        </a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="fullstack.html">Full Stack</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="html.html">HTML</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="css.html">CSS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="js.html">JavaScript</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="bs.html">Bootstrap</a>
+                    </li>
+                </ul>
+                <div class="d-flex ms-3">
+ <a class="btn btn-outline-light me-2" href="login.html">Log in</a>
+<a class="btn btn-success" href="register.html">Register</a>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold">Bootstrap</h1>
+            <p class="lead">The world's most popular framework for building responsive, mobile-first sites</p>
+        </div>
+    </header>
+
+    <!-- Content Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-6">
+                    <h2 class="mb-4">What is Bootstrap?</h2>
+                    <p>Bootstrap is a free and open-source CSS framework directed at responsive, mobile-first front-end web development. It contains CSS- and JavaScript-based design templates for typography, forms, buttons, navigation, and other interface components.</p>
+                    <p>Originally created by Twitter, Bootstrap has become one of the most popular front-end frameworks and open source projects in the world.</p>
+                    <a href="https://getbootstrap.com/" target="_blank" class="btn btn-primary">Official Website</a>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://getbootstrap.com/docs/5.0/assets/img/bootstrap-icons.png" alt="Bootstrap" class="img-fluid rounded-3 shadow">
+                </div>
+            </div>
+            
+            <h2 class="text-center mb-5">Key Features</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card text-center p-4">
+                        <i class="fas fa-mobile-alt feature-icon"></i>
+                        <h3>Responsive Design</h3>
+                        <p>Bootstrap's responsive CSS adjusts to phones, tablets, and desktops with a single code base.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card text-center p-4">
+                        <i class="fas fa-tachometer-alt feature-icon"></i>
+                        <h3>Rapid Development</h3>
+                        <p>Quickly prototype your ideas or build your entire app with our Sass variables and mixins.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card text-center p-4">
+                        <i class="fas fa-puzzle-piece feature-icon"></i>
+                        <h3>Components</h3>
+                        <p>Dozens of reusable components built to provide navigation, alerts, popovers, and more.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-12">
+                    <h2 class="mb-4">Basic Bootstrap Example</h2>
+                    <div class="bootstrap-example">
+                        <h3>Bootstrap Button Styles</h3>
+                        <button type="button" class="btn btn-primary me-2">Primary</button>
+                        <button type="button" class="btn btn-secondary me-2">Secondary</button>
+                        <button type="button" class="btn btn-success me-2">Success</button>
+                        <button type="button" class="btn btn-danger me-2">Danger</button>
+                        <button type="button" class="btn btn-warning me-2">Warning</button>
+                        <button type="button" class="btn btn-info me-2">Info</button>
+                        <button type="button" class="btn btn-light me-2">Light</button>
+                        <button type="button" class="btn btn-dark me-2">Dark</button>
+                    </div>
+                    
+                    <div class="bootstrap-example">
+                        <h3>Bootstrap Alert Styles</h3>
+                        <div class="alert alert-primary" role="alert">Primary alert</div>
+                        <div class="alert alert-secondary" role="alert">Secondary alert</div>
+                        <div class="alert alert-success" role="alert">Success alert</div>
+                        <div class="alert alert-danger" role="alert">Danger alert</div>
+                        <div class="alert alert-warning" role="alert">Warning alert</div>
+                        <div class="alert alert-info" role="alert">Info alert</div>
+                    </div>
+                                        <!-- Live Bootstrap Navbar Example -->
+                                        <div class="bootstrap-example">
+                                                <h3>Bootstrap Navbar Example</h3>
+                                                <nav class="navbar navbar-expand-lg navbar-light bg-light">
+                                                    <div class="container-fluid">
+                                                        <a class="navbar-brand" href="#">Navbar</a>
+                                                        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarExample" aria-controls="navbarExample" aria-expanded="false" aria-label="Toggle navigation">
+                                                            <span class="navbar-toggler-icon"></span>
+                                                        </button>
+                                                        <div class="collapse navbar-collapse" id="navbarExample">
+                                                            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                                                                <li class="nav-item">
+                                                                    <a class="nav-link active" aria-current="page" href="#">Home</a>
+                                                                </li>
+                                                                <li class="nav-item">
+                                                                    <a class="nav-link" href="#">Link</a>
+                                                                </li>
+                                                                <li class="nav-item dropdown">
+                                                                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                                                        Dropdown
+                                                                    </a>
+                                                                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                                                        <li><a class="dropdown-item" href="#">Action</a></li>
+                                                                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                                                                        <li><hr class="dropdown-divider"></li>
+                                                                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                                                                    </ul>
+                                                                </li>
+                                                            </ul>
+                                                            <form class="d-flex">
+                                                                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                                                                <button class="btn btn-outline-success" type="submit">Search</button>
+                                                            </form>
+                                                        </div>
+                                                    </div>
+                                                </nav>
+                                        </div>
+
+                                        <!-- Live Bootstrap Card Example -->
+                                        <div class="bootstrap-example">
+                                                <h3>Bootstrap Card Example</h3>
+                                                <div class="card" style="width: 18rem;">
+                                                    <img src="https://getbootstrap.com/docs/5.0/assets/brand/bootstrap-logo-shadow.png" class="card-img-top" alt="Bootstrap Logo">
+                                                    <div class="card-body">
+                                                        <h5 class="card-title">Bootstrap Card</h5>
+                                                        <p class="card-text">This is a simple card example using Bootstrap's card component.</p>
+                                                        <a href="https://getbootstrap.com/docs/5.0/components/card/" class="btn btn-primary" target="_blank">Learn more</a>
+                                                    </div>
+                                                </div>
+                                        </div>
+
+                                        <!-- Live Bootstrap Modal Example -->
+                                        <div class="bootstrap-example">
+                                                <h3>Bootstrap Modal Example</h3>
+                                                <!-- Button trigger modal -->
+                                                <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                                                    Launch demo modal
+                                                </button>
+
+                                                <!-- Modal -->
+                                                <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+                                                    <div class="modal-dialog">
+                                                        <div class="modal-content">
+                                                            <div class="modal-header">
+                                                                <h5 class="modal-title" id="exampleModalLabel">Modal title</h5>
+                                                                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                                            </div>
+                                                            <div class="modal-body">
+                                                                This is a live Bootstrap modal example. You can use modals for alerts, forms, or additional content.
+                                                            </div>
+                                                            <div class="modal-footer">
+                                                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                                                <button type="button" class="btn btn-primary">Save changes</button>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                        </div>
+<h3 class="mt-4">How it works:</h3>
+<p>
+Bootstrap provides pre-defined classes that make styling easier.  
+The <code>.container</code> class centers and provides spacing for content.  
+The <code>.row</code> and <code>.col-md-6</code> classes use Bootstrap’s grid system to create responsive columns.  
+The <code>.btn</code> and <code>.btn-primary</code> classes style a button with Bootstrap’s default colors.  
+This lets developers build responsive layouts without writing custom CSS from scratch.
+</p>
+
+                                        <!-- Live Bootstrap Grid Example -->
+                                        <div class="bootstrap-example">
+                                                <h3>Bootstrap Grid Layout Example</h3>
+                                                <div class="container">
+                                                    <div class="row">
+                                                        <div class="col-sm-4 bg-primary text-white p-3">.col-sm-4</div>
+                                                        <div class="col-sm-4 bg-secondary text-white p-3">.col-sm-4</div>
+                                                        <div class="col-sm-4 bg-success text-white p-3">.col-sm-4</div>
+                                                    </div>
+                                                </div>
+                                        </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+<footer class="py-5">
+    <div class="container">
+        <div class="text-center mb-4">
+            <img src="logo.png" 
+                 alt="Developer Logo" 
+                 width="60" 
+                 class="footer-logo mb-3">
+        </div>
+                <div class="col-lg-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <div class="d-flex flex-wrap">
+                        <a href="index.html" class="me-3 mb-2">Home</a>
+                        <a href="fullstack.html" class="me-3 mb-2">Full Stack</a>
+                        <a href="html.html" class="me-3 mb-2">HTML</a>
+                        <a href="css.html" class="me-3 mb-2">CSS</a>
+                        <a href="js.html" class="me-3 mb-2">JavaScript</a>
+                        <a href="bs.html" class="me-3 mb-2">Bootstrap</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5>Connect With Me</h5>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/9779745358270" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2025 Aaska Rauniyar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <div class="top-move" id="move-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Scroll to top button
+        const topButton = document.getElementById('move-top');
+        
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                topButton.classList.add('visible');
+            } else {
+                topButton.classList.remove('visible');
+            }
+        });
+        
+        topButton.addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

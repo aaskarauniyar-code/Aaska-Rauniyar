@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Full Stack Development portfolio showcasing HTML, CSS, JavaScript, Bootstrap and more">
+    <meta name="keywords" content="Full Stack Development, Web Development, Portfolio, HTML, CSS, JavaScript, Bootstrap">
+    <meta name="author" content="Aaska Rauniyar">
+    <meta name="copyright" content="Copyright © 2025">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta2/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assests/image/logo.png" type="image/x-icon">
+    
+    <style>
+        :root {
+            --primary-color: #522B5B;
+            --secondary-color: #854F6C;
+            --dark-color: #DFB6B2;
+            --light-color:#F4E1E0;
+        }
+        
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--primary-color);
+            line-height: 1.6;
+        }
+        
+        .navbar {
+            background-color: var(--primary-color) !important;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .hero-section {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 6rem 0;
+            margin-top: 60px;
+        }
+        
+        .tech-card {
+            border: none;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+            height: 100%;
+        }
+        
+        .tech-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .tech-icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            color: var(--secondary-color);
+        }
+        
+        footer {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        footer a {
+            color: var(--light-color);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        footer a:hover {
+            color: var(--secondary-color);
+        }
+        
+        .social-icon {
+            color: white;
+            transition: color 0.3s ease;
+            font-size: 1.2rem;
+            margin: 0 10px;
+        }
+        
+        .social-icon:hover {
+            color: var(--secondary-color);
+        }
+        
+        /* Back to top button */
+        .top-move {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            z-index: 100;
+            background: var(--secondary-color);
+            padding: 10px;
+            border-radius: 50%;
+            height: 50px;
+            width: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+        
+        .top-move.visible {
+            opacity: 1;
+        }
+        
+        .top-move i {
+            color: white;
+            font-size: 1.5rem;
+        }
+        
+        .section-title {
+            position: relative;
+            margin-bottom: 3rem;
+            color: var(--primary-color);
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: var(--secondary-color);
+        }
+        /* Logo specific styles */
+.logo-img {
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo-img:hover {
+    transform: scale(1.05);
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 15px rgba(26, 188, 156, 0.3);
+}
+
+/* Make navbar brand items align properly */
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+/* Footer logo styles */
+.footer-logo {
+    opacity: 0.9;
+    transition: all 0.3s ease;
+    filter: grayscale(20%);
+    border-radius: 12px;
+}
+
+.footer-logo:hover {
+    opacity: 1;
+    filter: grayscale(0%);
+    transform: scale(1.05);
+}
+    </style>
+    
+    <title>Full Stack Development Portfolio</title>
+</head>
+<body>
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+            <img src="logo.png" 
+                 alt="Full Stack Developer Logo" 
+                 width="50" 
+                 height="50" 
+                 class="me-2 logo-img">
+            <span class="d-none d-md-inline">Portfolio</span>
+        </a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="fullstack.html">Full Stack</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="html.html">HTML</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="css.html">CSS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="js.html">JavaScript</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="bs.html">Bootstrap</a>
+                    </li>
+                </ul>
+                <div class="d-flex ms-3">
+ <a class="btn btn-outline-light me-2" href="login.html">Log in</a>
+<a class="btn btn-success" href="register.html">Register</a>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-4">Full Stack Development</h1>
+                    <p class="lead mb-4">Master the complete web development stack from front-end to back-end technologies and build modern web applications.</p>
+                    <a class="btn btn-warning btn-lg" href="fullstack.html">Learn More</a>
+                </div>
+                <div class="col-lg-6 d-none d-lg-block">
+                    <img src="we development.png" alt="Web Development" class="img-fluid rounded-3 shadow">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section class="py-5">
+        <div class="container">
+            <h2 class="section-title text-center">Web Technologies</h2>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="tech-card text-center p-4">
+                        <i class="fab fa-html5 tech-icon"></i>
+                        <h3>HTML</h3>
+                        <p>The foundation of all web pages, providing structure and content for your websites.</p>
+                        <a href="html.html" class="btn btn-outline-primary">Learn More</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="tech-card text-center p-4">
+                        <i class="fab fa-css3-alt tech-icon"></i>
+                        <h3>CSS</h3>
+                        <p>Style your websites with beautiful designs, layouts, and responsive features.</p>
+                        <a href="css.html" class="btn btn-outline-primary">Learn More</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="tech-card text-center p-4">
+                        <i class="fab fa-js-square tech-icon"></i>
+                        <h3>JavaScript</h3>
+                        <p>Add interactivity and dynamic behavior to make your websites come alive.</p>
+                        <a href="js.html" class="btn btn-outline-primary">Learn More</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="tech-card text-center p-4">
+                        <i class="fas fa-bold tech-icon"></i>
+                        <h3>Bootstrap</h3>
+                        <p>Build responsive, mobile-first projects with the world's most popular front-end library.</p>
+                        <a href="bs.html" class="btn btn-outline-primary">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- Footer -->
+<footer class="py-5">
+    <div class="container">
+        <div class="text-center mb-4">
+            <img src="logo.png" 
+                 alt="Developer Logo" 
+                 width="60" 
+                 class="footer-logo mb-3">
+        </div>
+                <div class="col-lg-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <div class="d-flex flex-wrap">
+                        <a href="index.html" class="me-3 mb-2">Home</a>
+                        <a href="fullstack.html" class="me-3 mb-2">Full Stack</a>
+                        <a href="html.html" class="me-3 mb-2">HTML</a>
+                        <a href="css.html" class="me-3 mb-2">CSS</a>
+                        <a href="js.html" class="me-3 mb-2">JavaScript</a>
+                        <a href="bs.html" class="me-3 mb-2">Bootstrap</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5>Connect With Me</h5>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/9779745358270" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2025 Aaska Rauniyar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <div class="top-move" id="move-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Scroll to top button
+        const topButton = document.getElementById('move-top');
+        
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                topButton.classList.add('visible');
+            } else {
+                topButton.classList.remove('visible');
+            }
+        });
+        
+        topButton.addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>

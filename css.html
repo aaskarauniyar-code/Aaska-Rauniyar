@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Learn about CSS - the language for styling web pages and creating beautiful designs">
+    <meta name="keywords" content="CSS, Cascading Style Sheets, Web Design, Front-end Development">
+    <meta name="author" content="Aaska Rauniyar">
+    <meta name="copyright" content="Copyright © 2025">
+    
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta2/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/images/favicon.PNG" type="image/x-icon">
+    
+    <style>
+         :root {
+            --primary-color: #522B5B;
+            --secondary-color: #854F6C;
+            --dark-color: #DFB6B2;
+            --light-color: #ecf0f1;
+        }
+        
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--primary-color);
+            line-height: 1.6;
+        }
+        
+        .navbar {
+            background-color: var(--primary-color) !important;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .page-header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            padding: 5rem 0;
+            margin-top: 60px;
+            color: white;
+        }
+        
+        .feature-card {
+            border: none;
+            border-radius: 10px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+            height: 100%;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--secondary-color);
+            margin-bottom: 1rem;
+        }
+        
+        .css-example {
+            border: 1px solid #dee2e6;
+            border-radius: 5px;
+            padding: 15px;
+            margin-bottom: 20px;
+            background-color: #f8f9fa;
+        }
+        
+        .css-property {
+            background-color: #f1f1f1;
+            padding: 2px 5px;
+            border-radius: 3px;
+            font-family: monospace;
+        }
+        .logo-img {
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo-img:hover {
+    transform: scale(1.05);
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 15px rgba(26, 188, 156, 0.3);
+}
+       footer {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        footer a {
+            color: var(--light-color);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+        
+        footer a:hover {
+            color: var(--secondary-color);
+        }
+        
+        .social-icon {
+            color: white;
+            transition: color 0.3s ease;
+            font-size: 1.2rem;
+            margin: 0 10px;
+        }
+        
+        .social-icon:hover {
+            color: var(--secondary-color);
+        }
+         /* Back to top button */
+        .top-move {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            z-index: 100;
+            background: var(--secondary-color);
+            padding: 10px;
+            border-radius: 50%;
+            height: 50px;
+            width: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+        
+        .top-move.visible {
+            opacity: 1;
+        }
+        
+        .top-move i {
+            color: white;
+            font-size: 1.5rem;
+        }
+        
+        .section-title {
+            position: relative;
+            margin-bottom: 3rem;
+            color: var(--primary-color);
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: var(--secondary-color);
+        }
+    </style>
+    
+    <title>CSS - Portfolio</title>
+</head>
+<body>
+    <!-- Navigation -->
+   <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+            <img src="logo.png" 
+                 alt="Full Stack Developer Logo" 
+                 width="50" 
+                 height="50" 
+                 class="me-2 logo-img">
+            <span class="d-none d-md-inline">Portfolio</span>
+        </a>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link " href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="fullstack.html">Full Stack</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="html.html">HTML</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="css.html">CSS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="js.html">JavaScript</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="bs.html">Bootstrap</a>
+                    </li>
+                </ul>
+                <div class="d-flex ms-3">
+ <a class="btn btn-outline-light me-2" href="login.html">Log in</a>
+<a class="btn btn-success" href="register.html">Register</a>
+
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container text-center">
+            <h1 class="display-4 fw-bold">CSS</h1>
+            <p class="lead">Cascading Style Sheets - The language for styling web pages</p>
+        </div>
+    </header>
+
+    <!-- Content Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row mb-5">
+                <div class="col-lg-6">
+                    <h2 class="mb-4">What is CSS?</h2>
+                    <p>CSS (Cascading Style Sheets) is a stylesheet language used to describe the presentation of a document written in HTML or XML. CSS describes how elements should be rendered on screen, on paper, in speech, or on other media.</p>
+                    <p>CSS is one of the cornerstone technologies of the World Wide Web, alongside HTML and JavaScript. CSS is designed to enable the separation of presentation and content, including layout, colors, and fonts.</p>
+                    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" class="btn btn-primary">Learn More</a>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/CSS3_logo_and_wordmark.svg/1200px-CSS3_logo_and_wordmark.svg.png" alt="CSS" class="img-fluid rounded-3 shadow" style="max-height: 300px;">
+                </div>
+            </div>
+            
+            <h2 class="text-center mb-5">Key Features</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="feature-card text-center p-4">
+                        <i class="fas fa-paint-brush feature-icon"></i>
+                        <h3>Styling</h3>
+                        <p>Control colors, fonts, spacing, and other visual aspects of your web pages.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card text-center p-4">
+                        <i class="fas fa-th feature-icon"></i>
+                        <h3>Layout</h3>
+                        <p>Create complex layouts with Flexbox, Grid, and traditional positioning.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card text-center p-4">
+                        <i class="fas fa-mobile-alt feature-icon"></i>
+                        <h3>Responsiveness</h3>
+                        <p>Make your designs adapt to different screen sizes with media queries.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row mt-5">
+                <div class="col-12">
+                    <h2 class="mb-4">CSS Examples</h2>
+                    <div class="css-example">
+                        <h3>Basic CSS Syntax</h3>
+                        <pre><code>selector {
+    property: value;
+    another-property: value;
+}</code></pre>
+                    </div>
+                    <!-- Pure CSS Live Demo: Animated Box -->
+                    <div class="css-example">
+                        <h3>Pure CSS Live Demo: Animated Box</h3>
+                        <div class="animated-box-demo">
+                            <div class="animated-box"></div>
+                        </div>
+                        <style>
+                        .animated-box-demo {
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            height: 120px;
+                        }
+                        .animated-box {
+                            width: 60px;
+                            height: 60px;
+                            background: #1abc9c;
+                            border-radius: 10px;
+                            animation: moveBox 2s infinite alternate;
+                        }
+                        @keyframes moveBox {
+                            0% { transform: translateX(0); }
+                            100% { transform: translateX(120px); }
+                        }
+                        .top-move {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: var(--secondary-color);
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: 1000;
+}
+.top-move.visible {
+    opacity: 1;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+                        </style>
+                    </div>
+                    <h3 class="mt-4">How it works:</h3>
+<p>
+In the example, the <code>p</code> selector targets all paragraphs on the page and changes the text color to blue.  
+The <code>.hover-box</code> class applies a background color and padding to a box element.  
+When the user hovers over it, the <code>:hover</code> pseudo-class changes the background color to green.  
+This shows how CSS rules are applied to HTML elements to control their appearance and interactions.
+</p>
+
+                    <div class="css-example">
+                        <h3>Common CSS Properties</h3>
+                        <ul>
+                            <li><span class="css-property">color</span>: Sets text color</li>
+                            <li><span class="css-property">background-color</span>: Sets background color</li>
+                            <li><span class="css-property">font-family</span>: Specifies font</li>
+                            <li><span class="css-property">font-size</span>: Sets text size</li>
+                            <li><span class="css-property">margin</span>: Sets outer spacing</li>
+                            <li><span class="css-property">padding</span>: Sets inner spacing</li>
+                            <li><span class="css-property">border</span>: Creates borders</li>
+                            <li><span class="css-property">display</span>: Controls layout flow</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="css-example">
+                        <h3>CSS Box Model</h3>
+                        <img src="https://www.w3schools.com/css/box-model.gif" alt="CSS Box Model" class="img-fluid">
+                        <p class="mt-3">The CSS box model is essentially a box that wraps around every HTML element.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+<footer class="py-5">
+    <div class="container">
+        <div class="text-center mb-4">
+            <img src="logo.png" 
+                 alt="Developer Logo" 
+                 width="60" 
+                 class="footer-logo mb-3">
+        </div>
+                <div class="col-lg-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <div class="d-flex flex-wrap">
+                        <a href="index.html" class="me-3 mb-2">Home</a>
+                        <a href="fullstack.html" class="me-3 mb-2">Full Stack</a>
+                        <a href="html.html" class="me-3 mb-2">HTML</a>
+                        <a href="css.html" class="me-3 mb-2">CSS</a>
+                        <a href="js.html" class="me-3 mb-2">JavaScript</a>
+                        <a href="bs.html" class="me-3 mb-2">Bootstrap</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5>Connect With Me</h5>
+                    <div class="social-links">
+                        <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/9779745358270" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p class="mb-0">&copy; 2025 Aaska Rauniyar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <div class="top-move" id="move-top">
+        <i class="fas fa-arrow-up"></i>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0-beta2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Scroll to top button
+        const topButton = document.getElementById('move-top');
+        
+        window.addEventListener('scroll', function() {
+            if (window.pageYOffset > 300) {
+                topButton.classList.add('visible');
+            } else {
+                topButton.classList.remove('visible');
+            }
+        });
+        
+        topButton.addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
